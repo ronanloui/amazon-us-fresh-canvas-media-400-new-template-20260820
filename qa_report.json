@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-08-20T18:54:24.946Z",
+  "project": "amazon_us_fresh_canvas_media_400_new_template_20260820",
+  "totals": {
+    "designs": 400,
+    "files": 2000,
+    "filesystemJpegs": 2000,
+    "totalBytes": 1011108626,
+    "uniqueSha256": 2000
+  },
+  "designOrientationCounts": {
+    "V23": 200,
+    "H32": 200
+  },
+  "fileOrientationCounts": {
+    "V23": 1000,
+    "H32": 1000
+  },
+  "roleCounts": {
+    "MAIN": 400,
+    "FLAT": 400,
+    "SCENE": 400,
+    "DETAIL": 400,
+    "SIZE": 400
+  },
+  "themeCounts": {
+    "A01": {
+      "themeName": "现代有机抽象与中性色肌理",
+      "portraitDesigns": 35,
+      "landscapeDesigns": 35,
+      "designs": 70,
+      "files": 350
+    },
+    "A02": {
+      "themeName": "复古植物与 Cottagecore",
+      "portraitDesigns": 30,
+      "landscapeDesigns": 30,
+      "designs": 60,
+      "files": 300
+    },
+    "A03": {
+      "themeName": "自然山水与复古风景",
+      "portraitDesigns": 30,
+      "landscapeDesigns": 30,
+      "designs": 60,
+      "files": 300
+    },
+    "A04": {
+      "themeName": "海岸与海洋",
+      "portraitDesigns": 25,
+      "landscapeDesigns": 25,
+      "designs": 50,
+      "files": 250
+    },
+    "A05": {
+      "themeName": "复古 Halloween 与可爱暗黑",
+      "portraitDesigns": 25,
+      "landscapeDesigns": 25,
+      "designs": 50,
+      "files": 250
+    },
+    "A06": {
+      "themeName": "浴室趣味与办公室舒缓场景",
+      "portraitDesigns": 20,
+      "landscapeDesigns": 20,
+      "designs": 40,
+      "files": 200
+    },
+    "A07": {
+      "themeName": "宿舍年轻化与复古旅行",
+      "portraitDesigns": 20,
+      "landscapeDesigns": 20,
+      "designs": 40,
+      "files": 200
+    },
+    "A08": {
+      "themeName": "原创创意工作室系列",
+      "portraitDesigns": 15,
+      "landscapeDesigns": 15,
+      "designs": 30,
+      "files": 150
+    }
+  },
+  "artworkFidelity": {
+    "comparedFiles": 1600,
+    "meanAbsoluteErrorAverage": 0.4166571044921866,
+    "meanAbsoluteErrorMaximum": 0.8231336805555556,
+    "threshold": 8
+  },
+  "mainWhiteBackground": {
+    "checkedFiles": 400,
+    "cornerAverageMinimum": 255,
+    "threshold": 242
+  },
+  "sizeLayout": {
+    "checkedDesigns": 400,
+    "portraitRows": [
+      5,
+      2
+    ],
+    "landscapeRows": [
+      4,
+      3
+    ],
+    "labelFontPx": 40,
+    "labelPlacement": "independent white badge below each product",
+    "failures": 0
+  },
+  "contactSheets": [
+    "/Users/leo/Documents/ChatGPT/亚马逊/outputs/amazon_us_fresh_canvas_media_400_new_template_20260820/qa/contact_sheets/main_16_theme_orientation_samples.jpg",
+    "/Users/leo/Documents/ChatGPT/亚马逊/outputs/amazon_us_fresh_canvas_media_400_new_template_20260820/qa/contact_sheets/flat_16_theme_orientation_samples.jpg",
+    "/Users/leo/Documents/ChatGPT/亚马逊/outputs/amazon_us_fresh_canvas_media_400_new_template_20260820/qa/contact_sheets/scene_16_theme_orientation_samples.jpg",
+    "/Users/leo/Documents/ChatGPT/亚马逊/outputs/amazon_us_fresh_canvas_media_400_new_template_20260820/qa/contact_sheets/detail_16_theme_orientation_samples.jpg",
+    "/Users/leo/Documents/ChatGPT/亚马逊/outputs/amazon_us_fresh_canvas_media_400_new_template_20260820/qa/contact_sheets/size_16_theme_orientation_samples.jpg"
+  ],
+  "warnings": [],
+  "errors": []
+}

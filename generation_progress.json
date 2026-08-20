@@ -1,0 +1,15 @@
+{
+  "project": "amazon_us_fresh_canvas_media_400_new_template_20260820",
+  "sourceProject": "amazon_us_fresh_flat_art_400_20260820",
+  "repository": "ronanloui/amazon-us-fresh-canvas-media-400-new-template-20260820",
+  "startedAt": "2026-08-20T18:42:09.534Z",
+  "updatedAt": "2026-08-20T18:52:03.743Z",
+  "expectedDesigns": 400,
+  "expectedRolesPerDesign": 5,
+  "expectedFiles": 2000,
+  "selectedThisRun": 400,
+  "completedDesigns": 400,
+  "completedFiles": 2000,
+  "pendingDesigns": 0,
+  "nextPendingDesignId": null
+}
